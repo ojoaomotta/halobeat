@@ -1,0 +1,13 @@
+<Application x:Class="Lumn.App"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             ShutdownMode="OnExplicitShutdown">
+    <Application.Resources>
+        <SolidColorBrush x:Key="LumnBg" Color="#111114" />
+        <SolidColorBrush x:Key="LumnCard" Color="#1B1B21" />
+        <SolidColorBrush x:Key="LumnBorder" Color="#2C2C36" />
+        <SolidColorBrush x:Key="LumnAccent" Color="#FB6E90" />
+        <SolidColorBrush x:Key="LumnText" Color="#F4F4F6" />
+        <SolidColorBrush x:Key="LumnSubtext" Color="#9B9BA6" />
+    </Application.Resources>
+</Application>
